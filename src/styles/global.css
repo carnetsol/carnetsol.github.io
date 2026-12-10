@@ -58,7 +58,7 @@ p { margin: 1em 0; }
 img { border: none; max-width: 100%; height: auto; }
 
 h1, h2, h3 { font-family: Georgia, "New Century Schoolbook", Times, serif; }
-h1 { font-size: 2.1em; margin: .4em 0; font-style: italic; }
+h1 { font-size: 2.1em; margin: .4em 0; font-style: normal; }
 h2 { font-size: 1.4em; margin: .7em 0; font-weight: normal; }
 h3 { font-size: 1.1em; margin: 1em 0; color: #666; font-weight: normal; }
 
