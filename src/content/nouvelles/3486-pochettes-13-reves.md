@@ -1,14 +1,15 @@
-```yaml
+---
 titre: "Les pochettes de disque les plus belles (et les plus dingues) – 13 – Les rêves"
 date: 2026-12-10T13:21
 postId: 3486
-slug: belles-pochettes-dingues-13-reveurs
+slug: belles-pochettes-dingues-13-reves
 categories: 
   - Discographies
 vignette: /medias/carmignola_tracteur.webp
 chapo: |
   On s'approche de la fin du voyage. Les deux derniers chapitres seront consacrés à du <i>fan art</i> et de l'invention.
-```
+---
+<br>
 
 On s'approche de la fin du voyage. Les deux derniers chapitres seront consacrés à du <i>fan art</i> et de l'invention.
 
