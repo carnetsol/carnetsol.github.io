@@ -7,13 +7,13 @@ categories:
   - Discographies
 vignette: /medias/carmignola_tracteur.webp
 chapo: |
-  On s'approche de la fin du voyage. Les deux derniers chapitres seront consacrés à du <i>fan art</i> et de l'invention.
+  On s'approche de la fin du voyage. Les deux derniers chapitres seront consacrés à du <i>fan art</i> et de l'invention. Attention les yeux ! 
 ---
 <br>
 
-On s'approche de la fin du voyage. Les deux derniers chapitres seront consacrés à du <i>fan art</i> et de l'invention.
+On s'approche de la fin du voyage. Les deux derniers chapitres seront consacrés à du <i>fan art</i> et de l'invention. Attention les yeux ! 
 
-Précédemment dans *Les pochettes de disque les plus belles (et les plus dingues)* :
+… Précédemment, dans *Les pochettes de disque les plus belles (et les plus dingues)* :
 
 - [1 – Les bizarreries artistiques](https://carnetsol.fr/css/2025/08/03/3372-les-pochettes-de-disque-les-plus-belles-et-les-plus-dingues/) (3 août 2025)
 - [2 – Les références décalées](https://carnetsol.fr/css/2025/08/06/3373-les-pochettes-de-disque-les-plus-belles-et-les-plus-dingues-2-les-references-decalees/) (6 août 2025)
