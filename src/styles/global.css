@@ -76,7 +76,7 @@ a:focus-visible { outline: 2px solid var(--gold-frame); outline-offset: 2px; }
 	text-align: center;
 	border-bottom: 1px solid var(--gold-line);
 }
-#top h1 { margin: 0; letter-spacing: 2px; }
+#top h1 { margin: 0; letter-spacing: 2px; font-style: italic; }
 #top h1 a { color: var(--gold-line); font-weight: normal; }
 /* Une ligne d'écart de plus entre le titre et la devise. */
 #top .tagline { margin: 1.1em 0 0; color: #999; font-style: italic; font-size: .95em; }
