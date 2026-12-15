@@ -9,15 +9,19 @@ categories:
   - Discographies
 vignette: /medias/bizzarrie_nouveaute.png
 chapo: |
-  Nouveautés. 
+   Sur 896 albums écoutés de janvier à novembre, tout de même 493 étaient des nouvelles parutions !  Je vous propose donc une sélection des plus beaux disques fraîchement publiés, en commençant ici par le baroque et le classique.
 ---
 <br>
 
 <p align="center"><a href="/medias/bizzarrie_nouveaute.png" alt="" /></a></p>
 
+   *Sur 896 albums écoutés de janvier à novembre, tout de même 493 étaient des nouvelles parutions !  Je vous propose donc une sélection des plus beaux disques fraîchement publiés, en commençant ici par le baroque et le classique.*
+
+<hr>
+
 ## <u>1. Le projet</u>
 
-Pour pouvoir boucler 2026, je clôture la recension des nouveautés écoutées un mois avant terme, ce 28 novembre.
+Pour pouvoir boucler 2026, je clôture la recension des nouveautés écoutées un mois avant terme, début décembre.
 
 Pendant la première moitié de 2026, j'ai tenu [un podcast-vidéo](https://www.youtube.com/watch?v=pTdK-kr8iMA&list=PLLNKbb6ITxkMov5KaKnW6gWNQvj4wLQLS) assez complet sur les parutions. Puis, devant le temps pris (et le caractère peu pratique si l'on cherche un disque précis), j'ai privilégié la série 1899, plus stimulante pour moi, où le propos est davantage inédit, où de la nouvelle musique est présentée, où le commentaire est plus étayé est moins vaporeux — en commentant à la volée des disques dont je n'ai souvent même pas eu le loisir de la notice, le risque est grand de raconter des choses imprécises ou passant *à côté* du projet…
 
@@ -191,7 +195,7 @@ Joseph-François Salomon, A Nocte Temporis, Reinoud Van Mechelen, Annelies Van G
 30 janvier 2026
 Château de Versailles Spectacles
 
-> **Commenté en podcast-vidéo ([https://youtu.be/Bz2DCagDzTU](https://youtu.be/Bz2DCagDzTU?t=65), 0:01:05 → 0:03:22) :**
+> **Commenté en podcast-vidéo ([https://youtu.be/Bz2DCagDzTU](https://youtu.be/Bz2DCagDzTU?t=65), 0:01:05 → 0:03:22).**
 > 
 > Issu de la génération post-LULLYste, Salomon appartient à cette période qui met en avant la déclamation et le théâtre, qui prennent le pas sur la partie divertissements. Et sa *Médée* est un exemple des réussites de cette école, qu'on attendait depuis longtemps au disque – je n'avais jusqu'ici pu entendre que l'acte II en concert, par les étudiants du CRR de Paris.
 
@@ -312,7 +316,7 @@ Leonardo Vinci, Haymarket Opera Company, Craig Trompeter, Key’mon Murrah, Eric
 13 mars 2026
 Cedille Records
 
-> **Vidéo-podcast [https://youtu.be/MhbM4LxoKAE](https://youtu.be/MhbM4LxoKAE?t=643), 0:10:43 → 0:11:54) :**
+> **Vidéo-podcast [https://youtu.be/MhbM4LxoKAE](https://youtu.be/MhbM4LxoKAE?t=643), 0:10:43 → 0:11:54).**
 > 
 > L'opéra a eu sa petite réputation comme objet romain singulier, chanté en son temps uniquement par des hommes, rôles féminins inclus – du fait de restrictions propres aux États Pontificaux interdisant aux femmes de se produire sur scène (jusqu'à l'occupation française de 1798) –, argument qui fut mis en valeur lors de la re-création en 2012, avec des falsettistes-stars (dont le profil vocal n'est pas équivalent !) – Jaroussky, Cenčić, Fagioli, Sabadus dans les rôles de castrats.  
 > 
