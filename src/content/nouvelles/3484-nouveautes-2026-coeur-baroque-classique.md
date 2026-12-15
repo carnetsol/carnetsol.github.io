@@ -71,9 +71,9 @@ Les voici, classés pour plus de commodité par date de naissance du plus ancien
 
 ### Moulinié : Missa pro defunctis & Motets
 
-Étienne **Moulinié** (vers 1599)
-Étienne Moulinié, Michel Laplénie, Ensemble Vocal Sagittarius, La Fenice
-24 juillet 2026
+Étienne **Moulinié** (vers 1599)<br>
+Étienne Moulinié, Michel Laplénie, Ensemble Vocal Sagittarius, La Fenice<br>
+24 juillet 2026<br>
 Warner Classics
 
 > Réédition d'une exécution musicologique mais à l'ancienne de Moulinié. Œuvres très peu documentées par ailleurs, vraiment à la jointure entre les derniers contrepoints du premier baroque, hérités de la Renaissance, et l'attrait nouveau de la rhétorique déclamatoire ; interprétées avec une fraîcheur comme on n'en fait plus, à présent que le baroque est devenu un secteur plus seulement dévolu au passionnés.
@@ -84,9 +84,9 @@ Warner Classics
 
 ### Bizzarrie !
 
-Carlo **Farina** (vers 1604)
-Oslo Circles
-29 septembre 2025
+Carlo **Farina** (vers 1604)<br>
+Oslo Circles<br>
+29 septembre 2025<br>
 LAWO Classics
 
 > Matteis, Falconieri, Schmelzer, Fux, le meilleur du violon baroque réuni avec beaucoup de compositeurs plus obscurs, approchés dans une ambiance très « musique ancienne populaire », qui rappelle l'esthétique des *Curious Bards*. Assez grisant.
@@ -97,9 +97,9 @@ LAWO Classics
 
 ### Benevoli : Missae Angelus Domini & Dum complerentur
 
-Orazio **Benevoli** (1605)
-Orazio Benevoli, I Fagiolini
-3 avril 2026
+Orazio **Benevoli** (1605)<br>
+Orazio Benevoli, I Fagiolini<br>
+3 avril 2026<br>
 CORO
 
 > Grande version de messes du grand spécialité de la giga-polychoralité, Orazio Benevoli (ou Benevolo).
@@ -110,9 +110,9 @@ CORO
 
 ### Iberian Organ Music
 
-Pablo **Bruna** (1611)
-Peter De Jager
-25 septembre 2026
+Pablo **Bruna** (1611)<br>
+Peter De Jager<br>
+25 septembre 2026<br>
 HR Recordings
 
 > Cabanilles, Arauxo et autres Ibériques plus rares, joués sur un orgue local du XVe siècle… Le chantre sonne très amateur (un moine de l'abbaye, sans doute), mais tout cela participe d'une ambiance très authentique (dans tous les sens du terme).
@@ -123,9 +123,9 @@ HR Recordings
 
 ### Partout amour me vient chercher
 
-Henry **Dumont** (1620)
-Philippe Foulon, Cédric Costantino, Ensemble Capella Leonis
-12 décembre 2025
+Henry **Dumont** (1620)<br>
+Philippe Foulon, Cédric Costantino, Ensemble Capella Leonis<br>
+12 décembre 2025<br>
 Indésens Calliope Records
 
 > Airs à parties séparées de Dumont, entourés de musiques instrumentales rares de leur temps — des Grigny merveilleux !  Un répertoire qu'on entend peu au disque et encore moins en salle, qui témoigne de ce qu'est l'air de cour (issu du madrigal) avant qu'il ne devienne de plus en plus monodique au fil du XVIIe siècle.
@@ -136,9 +136,9 @@ Indésens Calliope Records
 
 ### Louis Couperin : The Complete Works, Vol. IV (At the Organ of Saint-Michel, Bolbec)
 
-Louis **Couperin** (vers 1626)
-Jean Rondeau
-14 novembre 2025
+Louis **Couperin** (vers 1626)<br>
+Jean Rondeau<br>
+14 novembre 2025<br>
 Erato
 
 > Le plus grand des Couperin – opinion en réalité très consensuelle dans les cercles où je m'ébroue – en version intégrale, c'est déjà rare en soi, et de surcroît interprété à très haut niveau, à un haut degré de phrasé, de caractère, d'inspiration. Clavecin et orgue sont documentés simultanément. Je n'ai pas écouté tous les volumes, mais ceux que j'ai fréquentés, dont ce volume IV, sont tout à fait superlatifs.
@@ -149,9 +149,9 @@ Erato
 
 ### Legrenzi: Compiete con le lettanie & antifone, Op. 7
 
-Giovanni **Legrenzi** (1626)
-Giovanni Legrenzi, Ensemble Polyharmonique, Alexander Schneider
-28 août 2026
+Giovanni **Legrenzi** (1626)<br>
+Giovanni Legrenzi, Ensemble Polyharmonique, Alexander Schneider<br>
+28 août 2026<br>
 CPO
 
 > Disque miraculeux que j'ai écouté en boucle. On y retrouve le meilleur de la musique italienne du XVIIe siècle : polyphonie sophistiquée, progressions harmoniques travaillées… mais aussi le sens mélodique exceptionnel de Legrenzi et le sens de poussée qui ont fait de lui le compositeur majeur de la transition entre *recitar cantando* et *opera seria*, incarnant à mon sens à la fois le meilleur des mondes — c'est-à-dire un galbe prosodique constant combiné à une imagination musicale extrêmement généreuse. 
@@ -164,9 +164,9 @@ CPO
 
 ### Aurora Germanica
 
-Samuel **Capricornus** (1628)
-Louise Ayrton
-18 septembre 2026
+Samuel **Capricornus** (1628)<br>
+Louise Ayrton<br>
+18 septembre 2026<br>
 Château de Versailles Spectacles
 
 > Répertoire baroque germanique pour violon, par la glorieuse Louise Ayrton ; vous trouverez quantité de pépites de ce répertoire dans l'album.
@@ -177,9 +177,9 @@ Château de Versailles Spectacles
 
 ### Mademoiselle Hilaire (Lully, Lambert, Cavalli)
 
-Jean-Baptiste **Lully** (1632)
-Lulli, Lambert, Cavalli…
-28 novembre 2025
+Jean-Baptiste **Lully** (1632)<br>
+Lulli, Lambert, Cavalli…<br>
+28 novembre 2025<br>
 L’Encelade
 
 > Disque de la fin d'année d'année dernière que je n'avais pas pu commenter. Disque consacré aux airs vocaux de ballet de LULLY, par une spécialiste (Virgine Thomas est un pilier du Chœur des Arts Florissants, avec de nombreux solos sacrés et petits rôles de tragédie à son répertoire) et quelques-uns des meilleurs musiciens de leur génération (notamment Emmanuel Resche-Caserta au violon, fondateur de l'Ensemble Exit et régulier violon solo des Arts Florissants). L'occasion d'entendre des entrées vocales marquantes issues de ballets LULLYstes peu courus.
@@ -190,9 +190,9 @@ L’Encelade
 
 ### Salomon: Médée et Jason
 
-Joseph-François **Salomon** (vers 1649)
-Joseph-François Salomon, A Nocte Temporis, Reinoud Van Mechelen, Annelies Van Gramberen, Chœur De Chambre De Namur, Cyril Costanzo, Lore Binon, Mélissa Petit, Marie-Andrée Bouchard-Lesieur
-30 janvier 2026
+Joseph-François **Salomon** (vers 1649)<br>
+Joseph-François Salomon, A Nocte Temporis, Reinoud Van Mechelen, Annelies Van Gramberen, Chœur De Chambre De Namur, Cyril Costanzo, Lore Binon, Mélissa Petit, Marie-Andrée Bouchard-Lesieur<br>
+30 janvier 2026<br>
 Château de Versailles Spectacles
 
 > **Commenté en podcast-vidéo ([https://youtu.be/Bz2DCagDzTU](https://youtu.be/Bz2DCagDzTU?t=65), 0:01:05 → 0:03:22).**
@@ -205,9 +205,9 @@ Château de Versailles Spectacles
 
 ### De Lalande: Jubilate Deo, Te Deum & Confitebimur tibi, Deus
 
-Michel Richard **Delalande** (1657)
-Michel Richard Delalande, Paul Colleaux, La Grande Écurie et la Chambre du Roy
-16 juin 2026
+Michel Richard **Delalande** (1657)<br>
+Michel Richard Delalande, Paul Colleaux, La Grande Écurie et la Chambre du Roy<br>
+16 juin 2026<br>
 Warner Classics
 
 > Réédition attendue si longtemps d'un disque doudou, indisponible depuis une vingtaine d'années… Unique enregistrement du *Jubilate Deo omnis Terra* de Lalande, œuvre tour à tour grandiose et mélancolique, par des artistes de la génération où l'expression rhétorique était le premier souci des exécutants. De Paul Colleaux, on a peu de chose hors quelques disques de musique sacrée française avec les Nantais (Stradivaria).
@@ -218,9 +218,9 @@ Warner Classics
 
 ### Reines
 
-Henry **Desmarest** (1661)
-Véronique Gens, Ensemble les Surprises, Louis-Noël Bestion de Camboulas
-6 mars 2026
+Henry **Desmarest** (1661)<br>
+Véronique Gens, Ensemble les Surprises, Louis-Noël Bestion de Camboulas<br>
+6 mars 2026<br>
 Alpha Classics
 
 > Un peu le modèle ultime de ce que devrait être un album de récital lyrique : des extraits exceptionnellement typés d'œuvres dont on ne dispose, pour la plupart, pas d'intégrales,
@@ -231,9 +231,9 @@ Alpha Classics
 
 ### The Curious Bards: [Ex]tradition - harmonia nova #1
 
-Turlough **O'Carolan** (1670), attribué en partie
-Musique traditionnelle, The Curious Bards, Ilektra Platiopoulou
-22 septembre 2017
+Turlough **O'Carolan** (1670), attribué en partie<br>
+Musique traditionnelle, The Curious Bards, Ilektra Platiopoulou<br>
+22 septembre 2017<br>
 harmonia mundi
 
 > Réédition de leur formidable album écossais de 2017. J'avais déjà détaillé leur démarche dans [ce podcast](https://carnetsol.fr/css/2023/07/31/3317--podcast-la-musique-populaire-imprimee-matrice-invisible-des-compositeurs-etablis/) : revenir précisément aux premières sources écrites et les exécuter sur un instrumentarium attesté, ce qu'ils font avec la rigueur des savants et le naturel de la musique traditionnelle. Jubilatoire (et instructif) !
@@ -244,9 +244,9 @@ harmonia mundi
 
 ### Jan Dismas Zelenka: Missa Circumcisionis ZWV 11
 
-Jan Dismas **Zelenka** (1679)
-Jan Dismas Zelenka, Collegium 1704, Collegium Vocale 1704, Václav Luks
-16 janvier 2026
+Jan Dismas **Zelenka** (1679)<br>
+Jan Dismas Zelenka, Collegium 1704, Collegium Vocale 1704, Václav Luks<br>
+16 janvier 2026<br>
 Accent
 
 > **Présentation en podcast-vidéo : [https://youtu.be/ybzHv03ax1k](https://youtu.be/ybzHv03ax1k?t=964), 0:16:04 → 0:22:43.**
@@ -259,9 +259,9 @@ Accent
 
 ### Francesco Conti: La colpa originale
 
-Francesco Bartolomeo **Conti** (1681)
-Francesco Bartolomeo Conti, Ensemble 1700, Dorothee Oberlinger
-5 novembre 2026
+Francesco Bartolomeo **Conti** (1681)<br>
+Francesco Bartolomeo Conti, Ensemble 1700, Dorothee Oberlinger<br>
+5 novembre 2026<br>
 CPO
 
 > Conti est un esprit fulgurant – voyez la *Follia di Spagna* qui clôt le premier acte de *Don Chisciotte in Sierra Morena* en forme de grand ensemble *concertato* ! – qui demeure peu documenté au disque. Et, comme on pouvait l'espérer, ce *Péché originel* viennois (où Conti s'était établi, d'abord comme théorbiste) n'est pas un oratorio parmi d'autres. On a certes de belles interventions lucifériennes (« Par men crudo a me l'Inferno »), mais habituelles dans les oratorios baroques de langue italienne ; en revanche, le délicat duo de reproches « Eva ingrata ! Ingrto Adamo ! », avec ses frottements de seconde (façon « Pur ti miro » de Monteverdi ou « Stabat Mater » de Pergolesi) montre une réelle science de l'écriture au service des atmosphères ; sans parler des très énergiques airs de Dieu (« Tutto il Mondo è vostro trono »), tenu par un ténor — vraiment, le maître tout-puissant des Univers, représenté par une tessiture aussi bâtarde ? De la très grande musique en tout cas, sur une bonne partie de l'œuvre.
@@ -272,9 +272,9 @@ CPO
 
 ### Pyrotechnies
 
-Georg Philipp **Telemann** (1681) & Vivaldi, Zelenka, Fasch, Califano…
-Sarbacanes, Gabriel Pidoux
-6 septembre 2024
+Georg Philipp **Telemann** (1681) & Vivaldi, Zelenka, Fasch, Califano…<br>
+Sarbacanes, Gabriel Pidoux<br>
+6 septembre 2024<br>
 Oktav Records
 
 > De très belles belles sonates baroques en trio ou quatuor, pour vents, dans une exécution d'une couleur et d'une sensibilité exceptionnelles. Leur album *Recto-Verso* de l'année dernière était déjà une merveille.
@@ -285,9 +285,9 @@ Oktav Records
 
 ### Telemann: Wind Overtures, Vol. 3
 
-Georg Philipp **Telemann** (1681)
-Georg Philipp Telemann, L'Orfeo Blaserensemble, Carin van Heerden
-3 juillet 2026
+Georg Philipp **Telemann** (1681)<br>
+Georg Philipp Telemann, L'Orfeo Blaserensemble, Carin van Heerden<br>
+3 juillet 2026<br>
 CPO
 
 > Ouverture, Suite, Sonate en trio qui mettent à l'honneur les vents. Telemann puise à tout ce qui se fait de mieux en Europe — voyez par exemple « En menuet » pour deux hautbois et basse continue, très marqué par l'influence des danses françaises, bien que le menuet n'y soit pas, dans les faits, très représenté. Son catalogue immense ne contient pas que des pépites, mais en l'occurrence, ce disque rassemble quelques-unes de ses œuvres extrêmement persuasives, accompagnés par une réalisation au clavecin très généreuse et bien captée.
@@ -298,9 +298,9 @@ CPO
 
 ### Italian Harpsichordists on Guitar
 
-Domenico **Scarlatti** (1685)
-Antonio de Innocentis
-25 février 2026
+Domenico **Scarlatti** (1685)<br>
+Antonio de Innocentis<br>
+25 février 2026<br>
 Brilliant Classics
 
 > Zipoli, D. Scarlatti, Cimarosa… Des compositeurs qui ne sont déjà pas tous connus en priorité pour leur musique de clavier, mais en transcription. Comme on pouvait s'y attendre, la simplicité du style de Scarlatti (dans l'idée, une note à chaque main et des accompagnements nets et pulsés) se fond particulièrement bien dans l'univers guitarin — à commencer par la Sonate K.1, ma préférée de tout l'immense corpus.
@@ -311,9 +311,9 @@ Brilliant Classics
 
 ### Vinci : Artaserse
 
-Leonardo **Vinci** (vers 1690)
-Leonardo Vinci, Haymarket Opera Company, Craig Trompeter, Key’mon Murrah, Eric Ferring, Kangmin Justin Kim, Emily Fons, Ryan Belongie, Elijah McCormack
-13 mars 2026
+Leonardo **Vinci** (vers 1690)<br>
+Leonardo Vinci, Haymarket Opera Company, Craig Trompeter, Key’mon Murrah, Eric Ferring, Kangmin Justin Kim, Emily Fons, Ryan Belongie, Elijah McCormack<br>
+13 mars 2026<br>
 Cedille Records
 
 > **Vidéo-podcast [https://youtu.be/MhbM4LxoKAE](https://youtu.be/MhbM4LxoKAE?t=643), 0:10:43 → 0:11:54).**
@@ -332,9 +332,9 @@ Cedille Records
 
 ### Joseph-Hector Fiocco: Petits motets, Vol. 3
 
-Joseph-Hector **Fiocco** (1703)
-Joseph-Hector Fiocco, Scherzi Musicali, Nicolas Achten
-20 novembre 2026
+Joseph-Hector **Fiocco** (1703)<br>
+Joseph-Hector Fiocco, Scherzi Musicali, Nicolas Achten<br>
+20 novembre 2026<br>
 Musique en Wallonie
 
 > L'incroyable label Musique en Wallonie a encore frappé un grand coup. Après l'inoubliable disque (devenu un doudou) de motets de Jean-Noël Hamal, voici que les Scherzi Musicali de Nicolas Achten proposent un troisième volume de petits motets de Joseph-Hector Fiocco, étonnante figure du plein XVIIIe siècle, mais chez qui sourd déjà une sensibilité romantique, moins formelle, plus émotionnelle, plus continue aussi. Des œuvres parmi les plus belles de la période, à mon sens (et c'est toujours remarquablement animé et chanté).
@@ -345,9 +345,9 @@ Musique en Wallonie
 
 ### Traetta: Ifigenia in Tauride
 
-Tommaso **Traetta** (1727)
-Tommaso Traetta, Les Talens Lyriques, Christophe Rousset, Novo Canto
-20 mars 2026
+Tommaso **Traetta** (1727)<br>
+Tommaso Traetta, Les Talens Lyriques, Christophe Rousset, Novo Canto<br>
+20 mars 2026<br>
 Aparté
 
 > Les Talens Lyriques ont un long compagnonnage avec Traetta, et ce nouveau volume confirme leur clairvoyance : la virtuosité de l'*opera seria* y est tempérée par l'influence du drame gluckiste à la française, avec un sens rhétorique, un emportement dramatique, de grandes ponctuations en accords et une instrumentation riche en accords de bois et en progression harmoniques plus développées — voyez par exemple l'exposition très sonore des pupitres de basson ! 
@@ -360,9 +360,9 @@ Aparté
 
 ### Jean-Baptiste Cardonne: Omphale
 
-Jean-Baptiste **Cardonne** (1730)
-Jean-Baptiste Cardonne, György Vashegyi, Orfeo Orchestra
-16 janvier 2026
+Jean-Baptiste **Cardonne** (1730)<br>
+Jean-Baptiste Cardonne, György Vashegyi, Orfeo Orchestra<br>
+16 janvier 2026<br>
 Glossa
 
 > **Extrait en podcast-vidéo : [https://youtu.be/mxW9miRgACQ](https://youtu.be/mxW9miRgACQ?t=7), 0:00:07 → 0:05:34.**
@@ -381,9 +381,9 @@ Glossa
 
 ### Haydn: La Création du monde
 
-Joseph **Haydn** (1732)
-Joseph Haydn, Julie Roset, Stanislas de Barbeyrac, Nahuel di Pierro, Le Concert de la Loge, Julien Chauvin, Chœur De Chambre De Namur
-27 mars 2026
+Joseph **Haydn** (1732)<br>
+Joseph Haydn, Julie Roset, Stanislas de Barbeyrac, Nahuel di Pierro, Le Concert de la Loge, Julien Chauvin, Chœur De Chambre De Namur<br>
+27 mars 2026<br>
 Alpha Classics
 
 > **Extrait du podcast-vidéo : ([https://youtu.be/yTqjJWfDRwg](https://youtu.be/yTqjJWfDRwg?t=484), 0:08:04 → 0:10:53).**
@@ -398,9 +398,9 @@ Alpha Classics
 
 ### Beck: Symphonies Op. 4, Nos. 4-6 & Pandore (Excerpts)
 
-Franz Ignaz **Beck** (1734)
-Franz Ignaz Beck, La Stagione Frankfurt, Michael Schneider
-8 mai 2026
+Franz Ignaz **Beck** (1734)<br>
+Franz Ignaz Beck, La Stagione Frankfurt, Michael Schneider<br>
+8 mai 2026<br>
 CPO
 
 > **Extrait du podcast-vidéo ([https://youtu.be/1S9AvAJSKaU](https://youtu.be/1S9AvAJSKaU?t=0), 0:00:00 → 0:04:46).**
@@ -420,9 +420,9 @@ CPO
 
 ### Vanhal: Sonatas for Violin and Pianoforte, Op. 30
 
-Johann Baptist **Vanhal** (1739)
-Johann Baptist Vanhal (Waṅhal, Wanhall, Van Hal, et aujourd'hui Vaňhal) ; Marco Pedrona, Matteo Bogazzi
-26 septembre 2025
+Johann Baptist **Vanhal** (1739)<br>
+Johann Baptist Vanhal (Waṅhal, Wanhall, Van Hal, et aujourd'hui Vaňhal) ; Marco Pedrona, Matteo Bogazzi<br>
+26 septembre 2025<br>
 Indésens Calliope Records
 
 > Plutôt que de vous forcer à écouter du mauvais Mozart ou du Beethoven moyen, si l'envie vous prend de sonates classiques, voilà un corpus qui regorge d'idées musicales et qui met en œuvre de véritables dialogues entre instruments !  C'est également, pour ne rien gâcher, ce que j'ai entendu de plus profond de Vaňhal à ce jour. 
@@ -435,9 +435,9 @@ Indésens Calliope Records
 
 ### Le Chevalier de Saint-George - Portrait
 
-Joseph Boulogne Chevalier de **Saint-George** (1745)
-Joseph Boulogne Chevalier de Saint-George, Théotime Langlois de Swarte, Bastien Rimondi, Victor Sicard, Orchestre de l'Opéra Royal, Lauranne Oliva
-15 mai 2026
+Joseph Boulogne Chevalier de **Saint-George** (1745)<br>
+Joseph Boulogne Chevalier de Saint-George, Théotime Langlois de Swarte, Bastien Rimondi, Victor Sicard, Orchestre de l'Opéra Royal, Lauranne Oliva<br>
+15 mai 2026<br>
 Château de Versailles Spectacles
 
 > **Extrait du podcast-vidéo ([https://youtu.be/MhbM4LxoKAE](https://youtu.be/MhbM4LxoKAE?t=844), 0:14:04 → 0:15:41).**
@@ -454,9 +454,9 @@ Château de Versailles Spectacles
 
 ### Schroeter & Mozart: Keyboard Concertos (Performed on Harp)
 
-Johann Samuel **Schroeter** (1753)
-Silke Aichhorn, Südwestdeutsches Kammerorchester Pforzheim, Douglas Bostock
-6 novembre 2025
+Johann Samuel **Schroeter** (1753)<br>
+Silke Aichhorn, Südwestdeutsches Kammerorchester Pforzheim, Douglas Bostock<br>
+6 novembre 2025<br>
 CPO
 
 > **Extrait de la vidéo-podcast : [https://youtu.be/fAY1uYIA6yg](https://youtu.be/fAY1uYIA6yg?t=247), 0:04:07 → 0:07:31.**
@@ -475,9 +475,9 @@ CPO
 
 ### Mozart's Contemporaries
 
-Paul **Wranitzky** (1756)
-La Speranza
-5 décembre 2025
+Paul **Wranitzky** (1756)<br>
+La Speranza<br>
+5 décembre 2025<br>
 Navona
 
 > Un quatuor de Pavel Vranický, dont j'ai souvent [clamé](https://carnetsol.fr/css/2019/05/27/3098-une-decennie-un-disque-1780-pavel-vranicky-l-apogee-de-la-symphonie-classique/) l'importance majeure !  À l'[opéra](https://carnetsol.fr/css/2012/07/15/2017-paul-wranitzky-oberon-avant-mozart-weber-et-deja-mieux/), dans les [symphonies](https://carnetsol.fr/css/2012/04/27/1967-qui-peut-egaler-les-dernieres-symphonies-de-mozart/)… mais il a aussi commis de la musique de chambre. Le mérite principal de ce disque réside d'ailleurs davantage dans le projet (trois compositeurs très importants de la fin du XVIIIe siècle, bien représentés au disque et très peu présents au concert) d'oser une fenêtre sur d'autres compositeurs, et de proposer un disque « Mozart » sans Mozart, en optimisant la plae du disque pour donner le maximum de place au répertoire négligé. 
@@ -490,9 +490,9 @@ Navona
 
 ### Wanczura & Fomin: Orchestral Works
 
-Evstignej **Fomin** (1761)
-Ensemble Altera Pars, Pavel Serbin
-5 juin 2026
+Evstignej **Fomin** (1761)<br>
+Ensemble Altera Pars, Pavel Serbin<br>
+5 juin 2026<br>
 CPO
 
 > **Extrait de la vidéo-podcast : [https://youtu.be/1S9AvAJSKaU](https://youtu.be/1S9AvAJSKaU?t=576), 0:09:36 → 0:13:01.**
@@ -511,9 +511,9 @@ CPO
 
 ### Elsner: String Quartets, Op. 8 Nos. 1-3
 
-Józef **Elsner** (1769)
-Józef Elsner, Elsner Ensemble
-26 juin 2026
+Józef **Elsner** (1769)<br>
+Józef Elsner, Elsner Ensemble<br>
+26 juin 2026<br>
 DUX
 
 > Même si l'interprétation de l'Elsner Ensemble n'a pas le charme frémissant (et le grain très prononcé des cordes en boyau) du disque du Quatuor Equilibrium, que je vous recommande en priorité, cette nouveauté sera l'occasion de redire l'importance considérable de cet opus 8 dans le répertoire de quatuor classique, d'une hauteur d'inspiration et d'une énergie très communicative, en particulier le deuxième de la série. Vous devez connaître ça si ce n'est déjà fait. 
@@ -524,9 +524,9 @@ DUX
 
 ### Beethoven: Symphonies Nos. 5 & 6 (Arr. for Wind Orchestra by Albert Schwarzmann)
 
-Ludwig van **Beethoven** (1770)
-Ludwig van Beethoven, Salzburg Wind Philharmonic, Hansjörg Angerer
-29 novembre 2024
+Ludwig van **Beethoven** (1770)<br>
+Ludwig van Beethoven, Salzburg Wind Philharmonic, Hansjörg Angerer<br>
+29 novembre 2024<br>
 Salzburg Wind Philharmonic
 
 > Il est toujours aussi étrange de place Beethoven dans une chronologie, et de parler de lui au milieu de tous ces Classiques, particulièrement pour ces symphonies qui défrisent sérieusement, jusqu'à l'auditeur du XXIe siècle.
@@ -539,9 +539,9 @@ Salzburg Wind Philharmonic
 
 ### Woelfl: Complete Duos for Harp & Piano
 
-Joseph **Woelfl** (1773)
-Joseph Woelfl, Duo Praxedis
-6 novembre 2026
+Joseph **Woelfl** (1773)<br>
+Joseph Woelfl, Duo Praxedis<br>
+6 novembre 2026<br>
 Toccata Classics
 
 > Wölfl se distingue toujours par l'élégance et la justesse de son expression musicale. Ici, dans ces pièces pour harpe et piano, le caractère apaisant domine, vraiment l'idéal pour une musique qui enveloppe comme un cocon protecteur, dans un flux permanent de belles idées qui n'attirent pas trop l'attention. (La musique de fond dans ce qu'elle a de plus noble et subjectivement nourrissant, en quelque sorte.)
@@ -552,9 +552,9 @@ Toccata Classics
 
 ### Johann Anton André: String Quartets op. 15, 1 & 3
 
-Johann Anton **André** (1775)
-Johann Anton André, Oxalis Quartet
-25 septembre 2026
+Johann Anton **André** (1775)<br>
+Johann Anton André, Oxalis Quartet<br>
+25 septembre 2026<br>
 CPO
 
 > De beaux quatuors de style classique, avec au centre de ce disque une innovation générique assez singulière : deux des *Poissons d'avril en différentes mesures synchrones* , qui manifestent une sensibilité exacerbée, pouvant passer insensiblement de la grave méditation en mineur à une mélodie majeure lumineuse, dont on sent soudain l'émotion sans l'avoir sentie changer. 
