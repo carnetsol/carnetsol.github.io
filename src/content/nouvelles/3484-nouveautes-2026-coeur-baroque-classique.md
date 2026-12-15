@@ -63,7 +63,7 @@ Comme je suis sûr de ne pas avoir le temps de tout commenter, je commence par l
 
 119 albums tout de même.
 
-Les voici, classés pour plus de commodité par date de naissance du plus ancien compositeur (ou, si c'est clair, du plus massivement représenté) du disque.
+Les voici, classés pour plus de commodité par date de naissance du plus ancien compositeur (ou, si plusieurs se partagent l'affiche, du plus représentatif) du disque.
 
 #### <u>A. Baroque</u>
 
@@ -321,6 +321,10 @@ Cedille Records
 > L'opéra a eu sa petite réputation comme objet romain singulier, chanté en son temps uniquement par des hommes, rôles féminins inclus – du fait de restrictions propres aux États Pontificaux interdisant aux femmes de se produire sur scène (jusqu'à l'occupation française de 1798) –, argument qui fut mis en valeur lors de la re-création en 2012, avec des falsettistes-stars (dont le profil vocal n'est pas équivalent !) – Jaroussky, Cenčić, Fagioli, Sabadus dans les rôles de castrats.  
 > 
 > L'atmosphère en est, comme toujours chez Vinci, brillante et « vivaldienne », mais j'ai été, contre toute attente, bien davantage séduit par la production du Haymarket Opera Company de Chicago, dont les moyens sont moins luxueux que Warner, et les noms moins prestigieux que Concerto Köln ou Diego Fasolis. Et précisément, je trouve ici une modestie, une moindre recherche des effets, avec des équilibres sonores traditionnels et stables… et pour tout dire une forme de *vérité* théâtrale dans leur approche, qui m'a réellement permis d'accéder à l'œuvre avec beaucoup de plaisir, parmi les *opere serie* particulièrement généreuses.
+
+---
+
+#### <u>B. Classicisme (et un peu autour)</u>
 
 ---
 
