@@ -1,0 +1,26 @@
+---
+titre: "Présidentiables en musique — 01 — Marine Tondelier "
+date: 2026-12-17T22:37
+postId: 3490
+slug: 2027-presidentiables-en-musique-01-marine-tondelier
+vignette: /medias/triomphe_republique_en_allegorie.jpg
+breve: true
+categories: 
+  - En passant - brèves et jeux
+  - Vaste monde et gentils
+
+---
+<br>
+
+Je vous renvoie à la description du concept (et à la précédente série de [2022](https://carnetsol.fr/css/2022/02/19/3260-si-les-candidats-etaient-des-personnages-d-opera/)), tout est présenté dans [cette notule](https://carnetsol.fr/css/2026/12/17/3489-2027-cap-deprime-elections-mais-en-musique-0-lancement/). 
+
+[[<audio controls="controls" preload="none"
+src="https://carnetsol.s3.filebase.io/elections/tondelier_heaume.mp3"
+style="font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; color: rgb(0, 0, 0); font-family: Verdana,Arial,Helevetica,sans-serif; font-size: 12.8px; text-align: left; background-color: rgb(255, 255, 255);"></audio>]]<br>
+<small>(Set Svanholm, Gustav Neidlinger, Philharmonique de Vienne, Georg Solti.)</small>
+
+« Où es-tu ma sœur ?  Je ne te vois plus. »
+
+Le heaume du [ralliement](https://www.huffingtonpost.fr/politique/article/pour-la-presidentielle-2027-marine-tondelier-rejoint-jean-luc-melenchon-et-c-est-desormais-officiel_373595.html) a causé sa translucidité absolue. 
+
+Subira-t-elle les mêmes outrages de l'Albe qui lui ravit l'instrument qu'elle a forgé pour sa propre soumission ?  Vous le saurez en suivant les prochains épisodes de nos (déplorables) vies d'électeurs. 

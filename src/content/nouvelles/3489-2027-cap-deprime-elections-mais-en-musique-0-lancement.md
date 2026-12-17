@@ -13,7 +13,9 @@ chapo: |
 ---
 <br>
 
-<p align="center"><a href="/medias/triomphe_republique_en_allegorie.jpg" alt="" /></a></p>
+<p align="center">
+    <img src="/medias/triomphe_republique_en_allegorie.jpg" alt="Triomphe de la République en allégorie" />
+</p>
 
 ## <u>1. La déprime, moteur de l'art</u>
 
@@ -30,45 +32,45 @@ Cette fois-ci, je vise plus large, des atmosphères qui leur conviennent. Et il 
 Je vais avoir de quoi m'occuper, en cette mi-décembre voici une petite liste de candidats déclarés : 
 
 </blockquote>
-Nathalie Arthaud — Lutte ouvrière
-Anasse Kazib — Révolution permanente
-Selma Labib — NPA-Révolutionnaires
-Mira Markovic (Parti Animaliste)
-Clara Egger (Solution Démocratique)
-Juan Branco — Les Ruches
-Manolo Mlekuz — Trajectoire
-Jean-Luc Mélenchon — La France insoumise
-Augustin Billetdoux — Sans étiquette (ancien assistant parlementaire écologiste)
-Joël Chevé — La France adulte
-Matthieu Pigasse — putatif
-Antoine Mikolajczak — Équinoxe
-Fabien Roussel — Parti communiste français
-Erwan Rohou — Mouvement écologiste indépendant
-Delphine Batho — Génération écologie
-Raphaël Glucksmann — Place publique / Parti Socialiste
-Benoît Mathieu — sans étiquette (candidat « cycliste »)
-François Hollande — décision de janvier
-Olivier Becht (se définit lui-même comme « extrême centre ») 
-Xavier Bertrand — Nous France
-Thierry Breton — putatif
-Bernard Cazeneuve — La Convention
-Bruno Le Maire — putatif (a préparé 50 propositions)
-Teddy Riner — La France qu'on veut
-Dominique de Villepin — La France humaniste
-Natacha Polony — Nous sommes la France
-Jean-François Legendre — À nous maintenant
-Gilles Platret — Divers droite (ex-LR) 
-Gabriel Attal — Renaissance
-Édouard Philippe — Horizons
-François Asselineau — Union populaire républicaine
-David Lisnard — Nouvelle Énergie
-Bruno Retailleau — Les Républicains
-Christian Collovati — Le Peuple français
-Marine Le Pen — Rassemblement national
-Nicolas Dupont-Aignan — Debout la France 
-Florian Philippot — Les Patriotes 
-Francis Lalanne — France Libre
-Éric Zemmour — Reconquête
+Nathalie Arthaud — Lutte ouvrière <br>
+Anasse Kazib — Révolution permanente <br>
+Selma Labib — NPA-Révolutionnaires <br>
+Mira Markovic (Parti Animaliste) <br>
+Clara Egger (Solution Démocratique) <br>
+Juan Branco — Les Ruches <br>
+Manolo Mlekuz — Trajectoire <br>
+Jean-Luc Mélenchon — La France insoumise <br>
+Augustin Billetdoux — Sans étiquette (ancien assistant parlementaire écologiste) <br>
+Joël Chevé — La France adulte <br>
+Matthieu Pigasse — putatif <br>
+Antoine Mikolajczak — Équinoxe <br>
+Fabien Roussel — Parti communiste français <br>
+Erwan Rohou — Mouvement écologiste indépendant <br>
+Delphine Batho — Génération écologie <br>
+Raphaël Glucksmann — Place publique / Parti Socialiste <br>
+Benoît Mathieu — sans étiquette (candidat « cycliste ») <br>
+François Hollande — décision de janvier <br>
+Olivier Becht (se définit lui-même comme « extrême centre »)  <br>
+Xavier Bertrand — Nous France <br>
+Thierry Breton — putatif <br>
+Bernard Cazeneuve — La Convention <br>
+Bruno Le Maire — putatif (a préparé 50 propositions) <br>
+Teddy Riner — La France qu'on veut <br>
+Dominique de Villepin — La France humaniste <br>
+Natacha Polony — Nous sommes la France <br>
+Jean-François Legendre — À nous maintenant <br>
+Gilles Platret — Divers droite (ex-LR)  <br>
+Gabriel Attal — Renaissance <br>
+Édouard Philippe — Horizons <br>
+François Asselineau — Union populaire républicaine <br>
+David Lisnard — Nouvelle Énergie <br>
+Bruno Retailleau — Les Républicains <br>
+Christian Collovati — Le Peuple français <br>
+Marine Le Pen — Rassemblement national <br>
+Nicolas Dupont-Aignan — Debout la France  <br>
+Florian Philippot — Les Patriotes  <br>
+Francis Lalanne — France Libre <br>
+Éric Zemmour — Reconquête <br>
 Sylvain Durif — Elvita
 </blockquote>
 
