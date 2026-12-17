@@ -16,7 +16,7 @@ Je vous renvoie à la [description du concept](https://carnetsol.fr/css/2026/12/
 <center>[[<audio controls="controls" preload="none"
 src="https://pub-b9ddde5d690d4b20bd9481155fad2c87.r2.dev/elections/2027/tondelier_heaume.mp3"
 style="font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; color: rgb(0, 0, 0); font-family: Verdana,Arial,Helevetica,sans-serif; font-size: 12.8px; text-align: left; background-color: rgb(255, 255, 255);"></audio>]]<br>
-<small>(Set Svanholm, Gustav Neidlinger, Philharmonique de Vienne, Georg Solti.)</small></center>
+<small>(Richard Wagner, <i>Das Rheingold</i>, scène du Tarnhelm)<br>(Set Svanholm, Gustav Neidlinger, Philharmonique de Vienne, Georg Solti.)</small></center>
 
 « Où es-tu ma sœur ?  Je ne te vois plus. »
 
