@@ -22,4 +22,4 @@ style="font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2;
 
 Le heaume du [ralliement](https://www.huffingtonpost.fr/politique/article/pour-la-presidentielle-2027-marine-tondelier-rejoint-jean-luc-melenchon-et-c-est-desormais-officiel_373595.html) a causé sa translucidité absolue. 
 
-Subira-t-elle les mêmes outrages de l'Albe lui ravissant l'instrument qu'elle a forgé pour sa propre soumission ?  Vous le saurez en suivant les prochains épisodes de nos (déplorables) vies d'électeurs. 
+En fera-t-elle un usage aussi astucieux qu'Alberich ? Subira-t-elle les mêmes outrages de l'Albe lui ravissant l'instrument qu'elle a forgé pour sa propre soumission ?  Vous le saurez en suivant les prochains épisodes de nos (déplorables) vies d'électeurs. 
