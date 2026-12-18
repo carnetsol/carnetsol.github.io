@@ -13,7 +13,7 @@ chapo: |
 ---
 <br>
 
-<center><iframe width="560" height="315" src="https://www.youtube.com/embed/BnEPuYiOBoM?si=bFH4mYTZyIETf871&amp;start=5109" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><small>José Cura à la Scala, en 1998.</small></center>
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/BnEPuYiOBoM?si=bFH4mYTZyIETf871&amp;start=5109" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br><small>José Cura à la Scala, en 1998.</small></center>
 
 Pour certains représentants politiques, faute d'avoir à dire quelque chose qui ne soit [*tutto il male che in bocca mi venia*](https://youtu.be/WaYlZQt-d60?t=4249) – et à vrai dire faute de spécificités fortes – autant se fonder sur leur empreinte (que nous espérons rester) locale. 
 
@@ -21,7 +21,7 @@ Or, je ne crois pas connaître d'autre évocation lyrique du Havre que celle de*
 
 Au contraire, chez Puccini, tout l'acte III, après l'arrestation de la fin de l'acte II, se déroule sur le port d'où Manon doit être déportée. Des Grieux y étale sa mélancolie dans un arioso où le nom de la ville est même prononcé : « Paris et Le Havre, fière et triste agonie » puis Lescaut mentionne « C'est Le Havre endormi ! / L'heure est venue ! »
 
-En réalité Eugène Scribe mentionne Le Havre à l'acte II dans un des dialogues parlés du livret qu'il a écrit pour Auber, mais pour une autre raison, non sans une certaine ironie : 
+En réalité Eugène Scribe mentionne Le Havre à l'acte II dans un des dialogues parlés du livret qu'il a écrit pour Auber, mais pour une autre raison, non sans une certaine ironie anticipée : 
 
 > MARGUERITE
 > 
