@@ -10,7 +10,7 @@ categories:
   - Vaste monde et gentils
 
 ---
-<br>
+
 Je vous renvoie à la [description du concept](https://carnetsol.fr/css/2026/12/17/3489-2027-cap-deprime-elections-mais-en-musique-0-lancement/)  (et à la précédente série de [2022](https://carnetsol.fr/css/2022/02/19/3260-si-les-candidats-etaient-des-personnages-d-opera/)) pour davantage de contexte. 
 
 <center>[[<audio controls="controls" preload="none"
