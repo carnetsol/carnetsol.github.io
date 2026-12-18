@@ -8,8 +8,8 @@ categories:
   - En passant - brèves et jeux
   - Vaste monde et gentils
 vignette: /medias/lescaut_cura_edouard_philippe.jpg
-  chapo: |
-   Pour certains représentants politiques, faute d'avoir à dire quelque chose qui ne soit <i>tutto il male che in bocca mi venia</i> – et à vrai dire faute de spécificités fortes – autant se fonder sur leur empreinte (que nous espérons rester) locale. 
+chapo: |
+  Pour certains représentants politiques, faute d'avoir à dire quelque chose qui ne soit <i>tutto il male che in bocca mi venia</i> – et à vrai dire faute de spécificités fortes – autant se fonder sur leur empreinte (que nous espérons rester) locale. 
    
 ---
 <br>
