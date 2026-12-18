@@ -17,7 +17,7 @@ chapo: |
 
 Pour certains représentants politiques, faute d'avoir à dire quelque chose qui ne soit [*tutto il male che in bocca mi venia*](https://youtu.be/WaYlZQt-d60?t=4249) – et à vrai dire faute de spécificités fortes – autant se fonder sur leur empreinte (que nous espérons rester) locale. 
 
-Or, je ne crois pas connaître d'autre évocation lyrique du Havre que celle de** *Manon Lescaut* de Giacomo Puccini** : chez Auber et chez Massenet, les amants sont séparés (à la fin du II ou du III, c'est selon) et nous ne les retrouvons que dans la lande de Louisiane pour l'acte final. 
+Or, je ne crois pas connaître d'autre évocation lyrique du Havre que celle de <b><i>Manon Lescaut</i> de Giacomo Puccini</b> : chez Auber et chez Massenet, les amants sont séparés (à la fin du II ou du III, c'est selon) et nous ne les retrouvons que dans la lande de Louisiane pour l'acte final. 
 
 Au contraire, chez Puccini, tout l'acte III, après l'arrestation de la fin de l'acte II, se déroule sur le port d'où Manon doit être déportée. Des Grieux y étale sa mélancolie dans un arioso où le nom de la ville est même prononcé : « Paris et Le Havre, fière et triste agonie » puis Lescaut mentionne « C'est Le Havre endormi ! / L'heure est venue ! »
 
