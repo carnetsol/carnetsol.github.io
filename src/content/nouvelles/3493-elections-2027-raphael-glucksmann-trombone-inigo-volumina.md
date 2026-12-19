@@ -6,7 +6,7 @@ slug: 3493-elections-2027-raphael-glucksmann-trombone-inigo-volumina
 categories: 
   - En passant - brèves et jeux
   - Vaste monde et gentils
-vignette: /medias/glucksmann_trombone_plan_serre.png
+vignette: /medias/glucksmann_image_de_trombone.png
 chapo: |
   Car Raphaël Glucksmann fait partie des candidats qui ont une réelle identité musicale, à laquelle il est impossible d'échapper si l'on pense à l'aspect sonore des choses. <br><br>
   Et j'ai plusieurs idées, au départ purement prosodiques.
@@ -14,7 +14,7 @@ chapo: |
 ---
 <br>
 
-<center><img src="/medias/glucksmann_trombone_plan_serre.png"></center>
+<center><img src="/medias/glucksmann_image_de_trombone.png"></center>
 
 J'avais prévenu que cette série serait dépolitisante : unique espoir d'évincer les réactionnaires ou cause de la division de la gauche ; seule véritable gauche républicaine ou authentique social-traître… je vais laisser tout ça de côté – même s'il y aurait pas mal d'œuvres convocables pour illustrer ces fractures, en particulier du côté de l'opéra et du ballet soviétiques, évidemment. 
 
@@ -33,6 +33,8 @@ Je n'avais vraiment pas prévu d'être aussi méchant avec ce garçon, d'autant 
 Car j'ai forcément pensé au plus bel exemple de tous les *glissandi* de trombone, tiré d'un des plus beaux opéras de tous les temps : don Iñigo Gomez <small>est un seigneur puissant</small> s'est dissimulé dans une horloge pour séduire la belle horlogère. Il tâche de lui faire sa déclaration, mais son embonpoint l'empêche de sortir. 
 
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/76v6MME665E?si=Go6oZpZOLeTSvive&amp;start=1482" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br><small>Nicolas Courjal et le trombone solo de l'Orchestre National de Lyon (direction Leonard Slatkin).<br>(La vidéo est déjà calée sur le bon extrait.)</small></center>
+
+<center><img src="/medias/glucksmann_trombone_plan_serre.png"></center>
 
 > Eh quoi !  lorsque j'eus tant de peine,  
 > Tant de peine à entrer, faut-il déjà sortir ? 
