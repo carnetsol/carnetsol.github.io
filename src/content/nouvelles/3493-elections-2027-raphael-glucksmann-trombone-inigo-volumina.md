@@ -14,15 +14,15 @@ chapo: |
 ---
 <br>
 
-<center><img src="/medias/glucksmann_image_de_trombone.png"></center>
+<center><a href="https://www.ensembleintercontemporain.com/fr/2003/01/solo-jerome-naulais-trombone/"><img src="/medias/glucksmann_image_de_trombone.png"></a></center>
 
 J'avais prévenu que cette série serait dépolitisante : unique espoir d'évincer les réactionnaires ou cause de la division de la gauche ; seule véritable gauche républicaine ou authentique social-traître… je vais laisser tout ça de côté – même s'il y aurait pas mal d'œuvres convocables pour illustrer ces fractures, en particulier du côté de l'opéra et du ballet soviétiques, évidemment. 
 
 Car Raphaël Glucksmann fait partie des candidats qui ont **une réelle identité musicale**, à laquelle il est impossible d'échapper si l'on pense à l'aspect sonore des choses. 
 
-Son [*Ode à la France*](https://www.youtube.com/watch?v=SMaCD5Ny5A0) a été méchamment moqué, tout ça à cause d'un bête défaut d'*appoggio* : le son n'est pas soutenu par le diaphragme, et, surpris par le manque de réaction de la foule, il tient sa note et laisse baisser la hauteur au fil de l'épuisement de son souffle. 
+Son [*Ode à la France*](https://www.youtube.com/watch?v=SMaCD5Ny5A0) a été méchamment moqué, tout ça à cause d'un bête défaut d'*appoggio* : le son n'est pas soutenu par le diaphragme, et, surpris par le manque de réaction de la foule, il tient sa note et en laisse baisser la hauteur au fil de l'épuisement de son souffle. 
 
-J'ai d'abord pensé à *Volumina* de György Ligeti, avec ses apparitions et disparitions progressives et terrifiantes de pans entiers du spectre, mais à la réécoute, le plus spectaculaire réside dans l'entrée — <b>on branche l'orgue avec tous les jeux ouverts, avant que les soufflets ne soient pleins</b>, ce qui cause cette sorte de cri en *glissando*. (Ne faites pas ça sur l'orgue de votre paroisse, ça abîme la mécanique.) Ce n'est donc pas tout à fait ça, plutôt qu'on monte jusqu'à la tension insoutenable <small>du cringe</small> plutôt qu'on ne s'effondre jusqu'à la disparition <small>des suffrages</small>. 
+J'ai d'abord pensé à *Volumina* de György Ligeti, avec ses apparitions et disparitions progressives et terrifiantes de pans entiers du spectre, mais à la réécoute, le plus spectaculaire réside dans l'entrée — <b>on branche l'orgue avec tous les jeux ouverts, avant que les soufflets ne soient pleins</b>, ce qui cause cette sorte de cri en *glissando*. (Ne faites pas ça sur l'orgue de votre paroisse, ça abîme la mécanique.) Ce n'est donc pas tout à fait ça, plutôt qu'on monte jusqu'à la tension insoutenable <small>du <i>cringe</i></small> plutôt qu'on ne s'effondre jusqu'à la disparition <small>des suffrages</small>. 
 
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/MoA7vgEgxHg?si=bTjovN_E53Ie-4t4&amp;start=13" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br><small>(La vidéo est déjà calée sur le bon extrait.)</center>
 
