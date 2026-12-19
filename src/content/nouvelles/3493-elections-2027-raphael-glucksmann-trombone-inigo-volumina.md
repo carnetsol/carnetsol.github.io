@@ -6,15 +6,15 @@ slug: 3493-elections-2027-raphael-glucksmann-trombone-inigo-volumina
 categories: 
   - En passant - brèves et jeux
   - Vaste monde et gentils
-vignette: /medias/glucksmann_trombone.png
+vignette: /medias/glucksmann_trombone_plan_serre.png
 chapo: |
-  Car Raphaël Glucksmann fait partie des candidats qui ont une réelle identité musicale, à laquelle il est impossible d'échapper si l'on pense à l'aspect sonore des choses. <br>
+  Car Raphaël Glucksmann fait partie des candidats qui ont une réelle identité musicale, à laquelle il est impossible d'échapper si l'on pense à l'aspect sonore des choses. <br><br>
   Et j'ai plusieurs idées, au départ purement prosodiques.
 
 ---
 <br>
 
-<center><img src="/medias/glucksmann_trombone.png"></center>
+<center><img src="/medias/glucksmann_trombone_plan_serre.png"></center>
 
 J'avais prévenu que cette série serait dépolitisante : unique espoir d'évincer les réactionnaires ou cause de la division de la gauche ; seule véritable gauche républicaine ou authentique social-traître… je vais laisser tout ça de côté – même s'il y aurait pas mal d'œuvres convocables pour illustrer ces fractures, en particulier du côté de l'opéra et du ballet soviétiques, évidemment. 
 
