@@ -13,7 +13,7 @@ chapo: |
 ---
 <br>
 
-<center><a href="/medias/melenchon_chavez.jpg"><img src="melenchon_chavez.jpg"></a><br><small>Carlos Chávez, Frida Kahlo et la danseuse Rosa Covarrubias.</small></center>
+<center><img src="/medias/melenchon_chavez.jpg"></a><br><small>Carlos Chávez, Frida Kahlo et la danseuse Rosa Covarrubias.</small></center>
 
 En [2022, pour la précédente série](https://carnetsol.fr/css/2022/02/19/3260-si-les-candidats-etaient-des-personnages-d-opera/), j'avais réussi à cerner le personnage — ou en tout cas l'idée qu'il semble se faire de lui-même. 
 
@@ -131,11 +131,11 @@ En effet « le bruit et la fureur » peuvent renvoyer à deux choses.
 
 D'abord à **Shakespeare**. Monologue de **Macbeth**, ayant appris la mort de Lady Macbeth. 
 
->. . . . . . . Out, out, brief candle !
->Life's but a walking shadow, a poor player
->That struts and frets his hour upon the stage
->And then is heard no more : it is a tale
->Told by an idiot, full of sound and fury,
+>. . . . . . . . . . . . . . . Out, out, brief candle !<br>
+>Life's but a walking shadow, a poor player<br>
+>That struts and frets his hour upon the stage<br>
+>And then is heard no more : it is a tale<br>
+>Told by an idiot, full of sound and fury,<br>
 >Signifying nothing.
 
 Ici, c'est une agitation vaine, la vie (ou en tout cas celle de Macbeth) est comparée à une histoire jouée par un acteurs, qui s'en va sans avoir rien changé au monde, ni même signifié pour lui. 
@@ -166,7 +166,7 @@ Le lien paraît ténu avec le propos du discours, mais son auteur le raccroche, 
 
 Mais je puis à nouveau le relier à un composition qui fait à peu près la même chose, l'utiliser comme prétexte : ***Klang and Fury*** de **Philippe Manoury**, œuvre de 1999 révisée en 2016. 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/AVK9s1kU63o?si=TSyDFwPHLtAV-kSv&amp;start=1793" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/AVK9s1kU63o?si=TSyDFwPHLtAV-kSv&amp;start=1793" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
 
 Commande conjointe des orchestres symphoniques de Chicago et de Cleveland, pour le 75e anniversaire [de Pierre Boulez](https://carnetsol.fr/css/2016/01/13/2752-retrospective-rituelle-in-memoriam-pierre-boulez/). 
 
