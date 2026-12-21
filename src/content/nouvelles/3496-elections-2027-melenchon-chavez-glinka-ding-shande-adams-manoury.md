@@ -71,7 +71,7 @@ Mais vu que j'ai aussi creusé d'autres pistes, pourquoi ne pas vous en faire pr
 
 --- 
 
-## <u>2. La Pologne, c'est <small>à</small> moi</u>
+## <u>2. La Pologne, c'est <small><small>à</small></small> moi</u>
 
 Toujours en explorant les angles possibles sur la politique étrangère, bien sûr il y avait de quoi jouer du côté de la Russie. 
 
