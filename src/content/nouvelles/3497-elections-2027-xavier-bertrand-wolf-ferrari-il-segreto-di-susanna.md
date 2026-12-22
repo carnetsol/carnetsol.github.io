@@ -1,6 +1,6 @@
 ---
 titre: "Présidentiables en musique — 06 — Xavier Bertrand"
-date: 2026-11-21T17:05
+date: 2026-12-22T16:50
 postId: 3497
 slug: 3497-elections-2027-xavier-bertrand-wolf-ferrari-il-segreto-di-susanna
 categories: 
