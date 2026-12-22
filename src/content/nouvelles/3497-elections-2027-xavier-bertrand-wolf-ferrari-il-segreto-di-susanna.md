@@ -6,16 +6,16 @@ slug: 3497-elections-2027-xavier-bertrand-wolf-ferrari-il-segreto-di-susanna
 categories: 
   - En passant - brèves et jeux
   - Vaste monde et gentils
-vignette: /medias/segreto_susanna_xavier_bertrand.jpg
+vignette: /medias/segreto_susanna_xavier_bertrand_serre.png
 chapo: |
   Xavier Bertrand a un secret. <br><br> Oh, pas un secret qui le mènera à être président de sitôt. <br><br> Mais…
 
 ---
 <br>
 
-<center><img src="/medias/segreto_susanna_xavier_bertrand.jpg"></a><br><small><i>Susannens Geheimnis</i>, 19 décembre 1930. Numérisée par le Staatsarchiv Ludwigsburg du <a href="http://www.landesarchiv-bw.de/plink/?f=2-2599360-1">Landesarchiv Baden-Württemberg</a>.</small></center>
+<center><img src="/medias/segreto_susanna_xavier_bertrand_serre.png"></a><br><small><i>Susannens Geheimnis</i>, 19 décembre 1930. <br>Numérisée par la Staatsarchiv Ludwigsburg de la <a href="http://www.landesarchiv-bw.de/plink/?f=2-2599360-1">Landesarchiv Baden-Württemberg</a>.</small></center>
 
-Si vous l'aviez manqué, Xavier est bel et bien candidat ; il a même fondé son mouvement politique au nom puissamment inspiré, *« Nous France »* — ce qui est piquant lorsqu'on en est la seule figure… et qu'on vient d'une région qui, pardon, est un peu considérée dans l'imaginaire collectif comme un lieu de sous-France.
+Si vous l'aviez manqué, Xavier Bertrand est bel et bien candidat ; il a même fondé son mouvement politique au nom puissamment inspiré, *« Nous France »* — ce qui est piquant lorsqu'on en est la seule figure… et qu'on vient d'une région qui, pardon, est un peu considérée dans l'imaginaire collectif comme un lieu de sous-France.
 
 Pourtant, Xavier Bertrand a un secret. 
 
