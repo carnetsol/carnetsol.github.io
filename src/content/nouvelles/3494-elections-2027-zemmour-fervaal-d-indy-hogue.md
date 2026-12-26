@@ -8,7 +8,7 @@ categories:
   - Vaste monde et gentils
 vignette: /medias/fervaal_schwabe_final_zemmour.png
 chapo: |
-  « Il doit avoir le nez busqué et les cheveux crépus, mais je préfèrerais le crâne chauve. »<br><br> « Restons unis pour la défense ;<br> Restons unis pour le salut commun ;<br> Marchons ensemble à la bataille<br> Et nous vaincrons les barbares noirs ! »
+  <br>« Il doit avoir le nez busqué et les cheveux crépus, mais je préfèrerais le crâne chauve. »<br><br> « Restons unis pour la défense ;<br> Restons unis pour le salut commun ;<br> Marchons ensemble à la bataille<br> Et nous vaincrons les barbares noirs ! »
 
 ---
 <br>
