@@ -1,0 +1,111 @@
+---
+// Formulaire d'abonnement à la lettre hebdomadaire.
+// Usage : import NewsletterForm from '../components/NewsletterForm.astro';  puis  <NewsletterForm />
+// À modifier une fois : l'adresse de votre Worker Cloudflare (voir LISEZMOI-lettre.md, étape 2).
+const ENDPOINT = 'https://lettre-carnetsol.VOTRE-COMPTE.workers.dev';
+const { endpoint = ENDPOINT } = Astro.props;
+---
+
+<section class="lettre" aria-labelledby="lettre-titre">
+  <h2 id="lettre-titre">La lettre de Carnets sur sol</h2>
+  <p>
+    Chaque lundi, les notules, brèves et vidéos de la semaine écoulée, dans un seul message.
+    Désinscription en un clic.
+  </p>
+
+  <form class="lettre-form" data-endpoint={endpoint} novalidate>
+    <label for="lettre-email">Votre adresse e-mail</label>
+    <div class="lettre-ligne">
+      <input id="lettre-email" name="email" type="email" inputmode="email" autocomplete="email" required />
+      <button type="submit">S’abonner</button>
+    </div>
+    <input class="lettre-piege" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <input type="hidden" name="ts" value="" />
+    <p class="lettre-statut" role="status" aria-live="polite"></p>
+    <p class="lettre-rgpd">
+      Votre adresse sert uniquement à l’envoi de cette lettre et n’est transmise à personne d’autre.
+      L’envoi est assuré par Brevo (société française). Un message de confirmation vous sera d’abord adressé.
+    </p>
+  </form>
+
+  <noscript><p>Le formulaire a besoin de JavaScript. Le flux RSS du site reste disponible en attendant.</p></noscript>
+</section>
+
+<style>
+  .lettre {
+    --encre: #2a211c;
+    --doux: #6b5d52;
+    --bordeaux: #7a1c2c;
+    --or: #a8822d;
+    --papier: #fbf7ec;
+    --filet: #d8c9a3;
+    margin: 3rem 0 1rem;
+    padding: 1.5rem 1.75rem 1.25rem;
+    background: var(--papier);
+    color: var(--encre);
+    border-top: 4px double var(--or);
+    border-bottom: 1px solid var(--filet);
+  }
+  .lettre h2 { margin: 0 0 0.5rem; color: var(--bordeaux); font-size: 1.5rem; line-height: 1.2; }
+  .lettre p { margin: 0 0 1rem; line-height: 1.55; }
+  .lettre label { display: block; margin-bottom: 0.35rem; font-style: italic; color: var(--doux); }
+  .lettre-ligne { display: flex; gap: 0.5rem; }
+  .lettre input[type='email'] {
+    flex: 1 1 auto; min-width: 0; padding: 0.55rem 0.7rem;
+    font: inherit; color: var(--encre); background: #fff; border: 1px solid var(--doux);
+  }
+  .lettre button {
+    padding: 0.55rem 1.1rem; font: inherit; font-weight: 600; cursor: pointer;
+    color: var(--papier); background: var(--bordeaux); border: 1px solid var(--bordeaux);
+  }
+  .lettre button:hover { background: #5e1522; }
+  .lettre button[disabled] { opacity: 0.6; cursor: wait; }
+  .lettre input:focus-visible, .lettre button:focus-visible { outline: 3px solid var(--or); outline-offset: 2px; }
+  .lettre-piege { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .lettre-statut { min-height: 1.5em; margin: 0.75rem 0 0.5rem; font-weight: 600; }
+  .lettre-statut[data-etat='ok'] { color: #1f5a2e; }
+  .lettre-statut[data-etat='erreur'] { color: var(--bordeaux); }
+  .lettre-rgpd { margin: 0; font-size: 0.85em; color: var(--doux); }
+  @media (max-width: 480px) {
+    .lettre-ligne { flex-direction: column; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('.lettre-form').forEach((form) => {
+    const ts = form.elements.namedItem('ts') as HTMLInputElement;
+    const statut = form.querySelector('.lettre-statut') as HTMLElement;
+    const bouton = form.querySelector('button') as HTMLButtonElement;
+    ts.value = String(Date.now());
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = form.querySelector<HTMLInputElement>('input[name="email"]')!;
+      if (!email.value || !email.checkValidity()) {
+        statut.dataset.etat = 'erreur';
+        statut.textContent = 'Saisissez une adresse e-mail valide.';
+        email.focus();
+        return;
+      }
+      bouton.disabled = true;
+      statut.dataset.etat = '';
+      statut.textContent = 'Envoi en cours…';
+      try {
+        const res = await fetch(form.dataset.endpoint!, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        });
+        const data = await res.json().catch(() => ({}));
+        statut.dataset.etat = res.ok ? 'ok' : 'erreur';
+        statut.textContent = data.message || (res.ok ? 'Merci !' : 'Une erreur est survenue.');
+        if (res.ok) email.value = '';
+      } catch {
+        statut.dataset.etat = 'erreur';
+        statut.textContent = 'Connexion impossible. Réessayez dans un instant.';
+      } finally {
+        bouton.disabled = false;
+      }
+    });
+  });
+</script>

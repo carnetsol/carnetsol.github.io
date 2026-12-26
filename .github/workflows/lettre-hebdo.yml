@@ -1,0 +1,48 @@
+name: Lettre hebdomadaire
+
+on:
+  schedule:
+    - cron: '0 7 * * 1' # lundi 07:00 UTC, soit 8 h (hiver) ou 9 h (été) à Paris
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Lundi de la semaine à envoyer (AAAA-MM-JJ). Vide = semaine écoulée."
+        required: false
+      dry_run:
+        description: "Aperçu seulement : rien n'est envoyé"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lettre-hebdo
+  cancel-in-progress: false
+
+jobs:
+  envoi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Assembler et envoyer
+        run: node scripts/newsletter/send.mjs
+        env:
+          INPUT_WEEK: ${{ github.event.inputs.week }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
+          NEWSLETTER_SENDER_EMAIL: ${{ vars.NEWSLETTER_SENDER_EMAIL }}
+          NEWSLETTER_SENDER_NAME: ${{ vars.NEWSLETTER_SENDER_NAME }}
+          NEWSLETTER_REPLY_TO: ${{ vars.NEWSLETTER_REPLY_TO }}
+      - name: Conserver l'aperçu
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apercu-lettre
+          path: newsletter-preview.html
+          if-no-files-found: ignore
